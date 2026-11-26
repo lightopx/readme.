@@ -1,130 +1,39 @@
- <div align="center">
-
-<br/>
-
-# L I G H T
-
-**INDEPENDENT DEVELOPER & TOOL CREATOR**
-
-*I build tools. I create systems. I turn ideas into reality.*
-
-<br/>
-
-`DISCORD` &nbsp; / &nbsp; `SOFTWARE` &nbsp; / &nbsp; `WEB` &nbsp; / &nbsp; `AUTOMATION`
-
-<br/>
-
-</div>
-
----
-
 <div align="center">
-
-## BEHIND THE CODE
-
+<!-- HERO BANNER -->
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:000000,50:050505,100:0B0B0B&height=250&section=header&text=L%20I%20G%20H%20T&fontSize=58&fontColor=FFFFFF&fontAlignY=43&desc=INDEPENDENT%20DEVELOPER%20%C2%B7%20TOOL%20CREATOR&descSize=13&descAlignY=66&descColor=777777" width="100%" alt="LIGHT — Independent Developer & Tool Creator" />
+<br />
+<p>
+  <strong>Quiet precision in code.</strong><br />
+  <sub>Designing purpose-built software, custom tools, automation systems, and dark interactive interfaces.</sub>
+</p>
+<br />
+<p>
+  <kbd>&nbsp;Software&nbsp;</kbd>&nbsp;
+  <kbd>&nbsp;Discord Systems&nbsp;</kbd>&nbsp;
+  <kbd>&nbsp;Web Platforms&nbsp;</kbd>&nbsp;
+  <kbd>&nbsp;Automation&nbsp;</kbd>&nbsp;
+  <kbd>&nbsp;Interface Design&nbsp;</kbd>
+</p>
+<br />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,25:161616,50:777777,75:161616,100:000000&height=2" width="100%" alt="" />
 </div>
-
-I'm Light — an independent developer focused on creating tools, software, and digital experiences.
-
-Most of my work revolves around building practical solutions, experimenting with technology, and developing projects that combine functionality with thoughtful design.
-
-I enjoy working across different areas of development, from Discord ecosystems and automation systems to web platforms and desktop applications.
-
-I don't stick to just one category. I build what I imagine.
-
----
-
-<div align="center">
-
-## WHAT I CREATE
-
-</div>
-
-| FIELD | DESCRIPTION |
-|:--|:--|
-| Discord Development | Bots, server utilities, moderation tools and custom integrations |
-| Software Engineering | Desktop applications, custom utilities and development tools |
-| Web Development | Interactive platforms, dashboards and personal experiences |
-| Automation | Multi-device systems, workflow automation and computer vision |
-| Gaming Development | Roblox scripting, Lua tools and gaming-related projects |
-
----
-
-<div align="center">
-
-## TECHNOLOGY
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=js,ts,py,cpp,lua,react,nextjs,nodejs,tailwind,qt,sqlite,postgres,git,github&theme=dark" />
-
-<br/><br/>
-
-</div>
-
----
-
-<div align="center">
-
-## SELECTED PROJECTS
-
-</div>
-
-### DEATHLOG
-`PERSONAL WEB PLATFORM`
-
-A custom digital identity platform focused on interactive profiles, personalization, modern interfaces and private administration.
-
-[deathlog.lol](https://deathlog.lol)
-
----
-
-### DISCORD VOICE BACKUP
-`DISCORD DEVELOPMENT`
-
-A project exploring Discord voice-related functionality and custom development.
-
-[View repository →](https://github.com/zercherhughen-lab/discord-voice-backup)
-
----
-
-### DISCORD TOOLS & SYSTEMS
-`BOTS · UTILITIES · AUTOMATION`
-
-Custom Discord tools, server management systems, bots, integrations and experimental utilities.
-
----
-
-### AUTOMATION PROJECTS
-`SOFTWARE · ANDROID · SYSTEMS`
-
-Experiments and custom applications involving automation, multi-device control, computer vision and workflow systems.
-
----
-
-### EXPERIMENTAL BUILDS
-`RESEARCH · DEVELOPMENT`
-
-Independent projects across web development, gaming ecosystems, scripting and software engineering.
-
----
-
-<div align="center">
-
-## CURRENT FOCUS
-
-Building better tools.
-Exploring new technologies.
-Turning ambitious ideas into working projects.
-
-<br/>
-
-**LESS TALK. MORE CREATION.**
-
-<br/>
-
----
-
-<sub>LIGHT · INDEPENDENTLY BUILT · © 2026</sub>
-
-</div>
+<br />
+<!-- 01 · ABOUT ME -->
+<sub>01 &nbsp;/&nbsp; IDENTITY</sub>
+<h2>About Me</h2>
+<p>
+  I am <strong>LIGHT</strong> — an independent developer and tool creator focused on turning practical ideas into fast, focused software. Most of my work starts with a concrete problem: a repetitive workflow that deserves automation, a community ecosystem that needs cleaner infrastructure, or a digital experience that should feel sharper and more intentional than off-the-shelf alternatives.
+</p>
+<p>
+  I move comfortably between backend logic, native desktop utilities, web applications, and visual design. Rather than treating engineering and aesthetics as separate stages, I build them together — combining reliable structure underneath with minimal, dark, distraction-free interfaces on the surface.
+</p>
+<p>
+  Everything I build is driven by curiosity and execution: prototyping quickly, stripping away unnecessary complexity, and refining details until the final tool feels effortless to use.
+</p>
+<br />
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <strong>Core Focus</strong><br />
+      <sub>Practical software, Discord ecosystems, custom utilities, web platforms, and workflow automation.</sub>
+    </td>
